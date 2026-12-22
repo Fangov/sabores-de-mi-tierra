@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Identidad del restaurante -->
+    <string name="app_name">Sabores de Mi Tierra</string>
+    <string name="descripcion_logo">Logo Sabores de Mi Tierra</string>
+    <string name="subtitulo">Tradición del campo chileno</string>
+    <string name="eslogan">El sabor de nuestras raíces</string>
+
+    <!-- Carta del restaurante -->
+    <string name="titulo_carta">Nuestra carta</string>
+    <string name="numero_mesa">Mesa N° 1</string>
+    <string name="nombre_pastel">Pastel de Choclo</string>
+    <string name="nombre_cazuela">Cazuela</string>
+    <string name="descripcion_pastel">Pastel de choclo</string>
+    <string name="descripcion_cazuela">Cazuela chilena</string>
+    <string name="precio_pastel">$12.000 c/u</string>
+    <string name="precio_cazuela">$10.000 c/u</string>
+    <string name="cantidad">Cantidad:</string>
+    <string name="cantidad_inicial">0</string>
+
+    <!-- Resumen del pedido -->
+    <string name="titulo_resumen">Resumen del pedido</string>
+    <string name="subtotal_comida">Subtotal comida</string>
+    <string name="propina">Propina 10%</string>
+    <string name="total_pagar">TOTAL A PAGAR</string>
+    <string name="monto_inicial">$0</string>
+
+</resources>

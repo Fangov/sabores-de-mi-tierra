@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Colores inspirados en el campo chileno -->
+    <color name="verde_bosque">#355E3B</color>
+    <color name="verde_oliva">#788B50</color>
+    <color name="crema_natural">#F5F0E1</color>
+    <color name="marron_tierra">#795548</color>
+    <color name="amarillo_trigo">#D9C27D</color>
+    <color name="blanco_calido">#FFFCF5</color>
+    <color name="texto_oscuro">#2D3628</color>
+</resources>
